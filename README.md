@@ -16,3 +16,4 @@ Students struggle with productivity, academic stress, and consistency.
 - Product thinking
 - AI workflows
 - No-code tools
+- https://fantastic-naiad-478745.netlify.app/
